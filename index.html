@@ -1240,7 +1240,7 @@
       </nav>
 
       <div class="header-right">
-        <a href="tel:+79990000009" class="phone-link mono">+7 (999) 000-00-09</a>
+        <a href="tel:+79265907227" class="phone-link mono">+7 (926) 590-72-27</a>
         <a href="#contact" class="btn btn-sm">Заявка</a>
         <button class="burger" id="burgerBtn" aria-label="Меню">☰</button>
       </div>
@@ -1254,8 +1254,8 @@
     <a href="#standards" class="m-link">Как мы работаем</a>
     <a href="#reviews" class="m-link">Отзывы клиентов</a>
     <a href="#faq" class="m-link">Частые вопросы</a>
-    <a href="tel:+79990000009" class="btn btn-full" style="margin-top: 10px;">Позвонить +7 (999) 000-00-09</a>
-    <a href="https://t.me/username" target="_blank" class="btn btn-ghost btn-full">Написать в Telegram</a>
+    <a href="tel:+79265907227" class="btn btn-full" style="margin-top: 10px;">Позвонить +7 (926) 590-72-27</a>
+    <a href="https://t.me/sigmapazan" target="_blank" class="btn btn-ghost btn-full">Написать в Telegram</a>
   </div>
 
   <!-- HERO -->
@@ -1268,7 +1268,7 @@
 
         <div class="hero-actions">
           <a href="#calc" class="btn">Собрать смету онлайн →</a>
-          <a href="https://t.me/username" target="_blank" class="btn btn-ghost">Написать мастеру в TG</a>
+          <a href="https://t.me/sigmapazan" target="_blank" class="btn btn-ghost">Написать мастеру в TG</a>
         </div>
 
         <div class="hero-metrics">
@@ -1653,17 +1653,17 @@
           <div class="direct-card">
             <div>
               <small class="mono">ТЕЛЕФОН / ЗВОНОК</small>
-              <a href="tel:+79990000009" class="mono">+7 (999) 000-00-09</a>
+              <a href="tel:+79265907227" class="mono">+7 (926) 590-72-27</a>
             </div>
-            <button type="button" class="copy-btn mono" data-copy="+79990000009">Копировать</button>
+            <button type="button" class="copy-btn mono" data-copy="+79265907227">Копировать</button>
           </div>
 
           <div class="direct-card">
             <div>
               <small class="mono">TELEGRAM (БЫСТРЕЕ ВСЕГО)</small>
-              <a href="https://t.me/username" target="_blank" class="mono">@username</a>
+              <a href="https://t.me/sigmapazan" target="_blank" class="mono">@sigmapazan</a>
             </div>
-            <a href="https://t.me/username" target="_blank" class="btn btn-sm">Открыть TG ↗</a>
+            <a href="https://t.me/sigmapazan" target="_blank" class="btn btn-sm">Открыть TG ↗</a>
           </div>
         </div>
       </div>
@@ -1700,8 +1700,8 @@
   </footer>
 
   <script>
-    // Настройка вашего Telegram (замените username на свой реальный ник без @)
-    const TG_USERNAME = 'username';
+    // Настройка вашего Telegram (замените sigmapazan на свой реальный ник без @)
+    const TG_sigmapazan = 'sigmapazan';
 
     // 1. Прогресс-бар скролла
     const progressEl = document.getElementById('scrollProgress');
@@ -1885,7 +1885,7 @@
       receiptTimeEl.textContent = formatMins(totalMins);
 
       const summary = buildOrderSummaryText().text;
-      tgDirectOrder.href = `https://t.me/${TG_USERNAME}?text=${encodeURIComponent('Здравствуйте! Расчёт с сайта:\n' + summary)}`;
+      tgDirectOrder.href = `https://t.me/${TG_sigmapazan}?text=${encodeURIComponent('Здравствуйте! Расчёт с сайта:\n' + summary)}`;
     }
 
     document.querySelectorAll('.d-tab').forEach(tab => {
@@ -2062,7 +2062,7 @@
       const details = document.getElementById('fDetails').value.trim() || 'Консультация по ремонту/сборке ПК';
       const ticket = 'PCM-' + Math.floor(1000 + Math.random() * 9000);
       const tgMsg = `Заявка #${ticket}\nИмя: ${name}\nКонтакт: ${contact}\n\n${details}`;
-      const tgLink = `https://t.me/${TG_USERNAME}?text=${encodeURIComponent(tgMsg)}`;
+      const tgLink = `https://t.me/${TG_sigmapazan}?text=${encodeURIComponent(tgMsg)}`;
 
       const res = document.getElementById('formResult');
       res.innerHTML = `<b>[OK] ЗАЯВКА #${ticket} СФОРМИРОВАНА.</b> Мастер свяжется в течение 10 минут. <a href="${tgLink}" target="_blank" style="color:var(--accent); text-decoration:underline; display:inline-block; margin-top:6px;">Продублировать сразу в Telegram ↗</a>`;
