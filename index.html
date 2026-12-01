@@ -472,11 +472,10 @@
       padding: 14px 0;
     }
 
-    .marquee-track {
+     .marquee-track {
       display: flex;
-      gap: 44px;
       width: max-content;
-      animation: marquee 28s linear infinite;
+      animation: marquee 55s linear infinite;
       font-size: 12px;
       color: var(--dim);
       font-weight: 600;
@@ -484,7 +483,16 @@
       text-transform: uppercase;
     }
 
-    .marquee-track span b { color: var(--muted); margin-right: 44px; }
+    .marquee-track span {
+      display: flex;
+      flex-shrink: 0;
+    }
+
+    .marquee-track span b {
+      color: var(--muted);
+      margin-right: 44px;
+      white-space: nowrap;
+    }
 
     @keyframes marquee {
       from { transform: translateX(0); }
@@ -1309,6 +1317,8 @@
   <!-- Бегущая строка железа -->
   <div class="marquee-wrap mono" aria-hidden="true">
     <div class="marquee-track">
+      <span><b>HONEYWELL PTM7950</b><b>ARCTIC MX-6</b><b>OCCT STABILITY</b><b>FURMARK</b><b>NOCTUA</b><b>SEASONIC</b><b>BE QUIET!</b><b>ASUS ROG</b><b>MSI</b><b>CURVE OPTIMIZER</b></span>
+      <span><b>HONEYWELL PTM7950</b><b>ARCTIC MX-6</b><b>OCCT STABILITY</b><b>FURMARK</b><b>NOCTUA</b><b>SEASONIC</b><b>BE QUIET!</b><b>ASUS ROG</b><b>MSI</b><b>CURVE OPTIMIZER</b></span>
       <span><b>HONEYWELL PTM7950</b><b>ARCTIC MX-6</b><b>OCCT STABILITY</b><b>FURMARK</b><b>NOCTUA</b><b>SEASONIC</b><b>BE QUIET!</b><b>ASUS ROG</b><b>MSI</b><b>CURVE OPTIMIZER</b></span>
       <span><b>HONEYWELL PTM7950</b><b>ARCTIC MX-6</b><b>OCCT STABILITY</b><b>FURMARK</b><b>NOCTUA</b><b>SEASONIC</b><b>BE QUIET!</b><b>ASUS ROG</b><b>MSI</b><b>CURVE OPTIMIZER</b></span>
     </div>
